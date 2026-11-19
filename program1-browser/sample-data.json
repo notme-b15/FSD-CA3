@@ -1,0 +1,5 @@
+[
+  {"id":1,"studentName":"Aditi Sharma","email":"aditi@example.com","company":"Infosys","position":"Graduate Engineer","cgpa":8.7,"status":"Applied"},
+  {"id":2,"studentName":"Rahul Mehta","email":"rahul@example.com","company":"TCS","position":"System Engineer","cgpa":8.2,"status":"Shortlisted"},
+  {"id":3,"studentName":"Neha Patil","email":"neha@example.com","company":"Accenture","position":"Analyst","cgpa":9.1,"status":"Interview Scheduled"}
+]

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Management – Browser App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">COLLEGE PLACEMENT CELL</p>
+      <h1>Placement Management</h1>
+      <p>Program 1 · HTML, CSS and JavaScript</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add placement application</h2>
+      <form id="placementForm">
+        <div class="form-grid">
+          <label>Student name<input id="studentName" required minlength="2" placeholder="e.g. Aditi Sharma"></label>
+          <label>Email<input id="email" type="email" required placeholder="student@example.com"></label>
+          <label>Company<input id="company" required placeholder="e.g. Infosys"></label>
+          <label>Position<input id="position" required placeholder="e.g. Graduate Engineer"></label>
+          <label>CGPA<input id="cgpa" type="number" min="0" max="10" step="0.01" required placeholder="8.5"></label>
+        </div>
+        <button type="submit">Add application</button>
+        <p id="formMessage" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <div><h2>Applications</h2><p id="count">Loading records…</p></div>
+        <div class="toolbar-actions">
+          <input id="search" type="search" placeholder="Search student or company" aria-label="Search">
+          <select id="sort" aria-label="Sort records">
+            <option value="name">Sort by student</option>
+            <option value="company">Sort by company</option>
+            <option value="cgpa">Sort by CGPA (high to low)</option>
+          </select>
+        </div>
+      </div>
+      <div id="error" class="error" role="alert"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Student</th><th>Company / Position</th><th>CGPA</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="recordsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

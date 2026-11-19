@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1794681404961,
+    "studentName": "Aarav Shah",
+    "email": "aarav@example.com",
+    "company": "TCS",
+    "position": "Developer",
+    "cgpa": 8.5,
+    "status": "Applied",
+    "createdAt": "2026-11-14T18:36:44.961Z"
+  }
+]
